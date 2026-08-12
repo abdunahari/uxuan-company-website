@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /admin/login
+Disallow: /storage/
+Disallow: /vendor/
+
+Sitemap: https://www.uxuanco.com/sitemap.xml
