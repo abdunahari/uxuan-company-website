@@ -9,18 +9,14 @@
 <!-- 01 / THE COVER -->
 
 <p align="center">
-  <img
-    src="./assets/uxuan-showcase/01-cover.svg"
-    width="100%"
-    alt="UXUAN International Trading Company"
-  />
+  <img src="./01-cover.svg" width="100%" alt="UXUAN International Trading Company"/>
 </p>
 
 
 <!-- WEBSITE PREVIEW -->
 
 <p align="center">
-  <a href="https://www.uxuanco.com/"><img src="./assets/uxuan-showcase/platform-preview.webp" width="100%" alt="UXUAN Desktop and Mobile Experience"/></a>
+  <a href="https://www.uxuanco.com/"><img src="./platform-preview.webp" width="100%" alt="UXUAN Desktop and Mobile Experience"/></a>
 </p>
 
 
@@ -34,33 +30,30 @@
 <!-- 02 / THE CONCEPT -->
 
 <p align="center">
-  <img
-    src="./assets/uxuan-showcase/02-overview.svg"
-    width="100%"
-    alt="The Concept"
-  />
+  <img src="./02-overview.svg" width="100%" alt="The Concept"/>
 </p>
 
 
 <!-- 03 / THE FEATURES -->
 
 <p align="center">
-  <img
-    src="./assets/uxuan-showcase/03-features.svg"
-    width="100%"
-    alt="The Features"
-  />
+  <img src="./03-features.svg" width="100%" alt="The Features"/>
+</p>
+
+
+<!-- 04 / THE TECHNOLOGY -->
+
+<h2 align="center">THE TECHNOLOGY.</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,php,vite&amp;theme=dark" alt="Technology Stack"/>
 </p>
 
 
 <!-- 05 / THE CONNECTION -->
 
 <p align="center">
-  <img
-    src="./assets/uxuan-showcase/05-connection.svg"
-    width="100%"
-    alt="The Connection"
-  />
+  <img src="./05-connection.svg" width="100%" alt="The Connection"/>
 </p>
 
 
